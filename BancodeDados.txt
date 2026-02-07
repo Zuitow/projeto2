@@ -1,0 +1,37 @@
+CREATE DATAS projeto;
+
+----------------------------
+
+CREATE TABLE usuarios (
+  user_id INT NOT NULL AUTO_INCREMENT,
+  email VARCHAR(45) NOT NULL,
+  senha VARCHAR(45) NOT NULL,
+  PRIMARY KEY (user_id),
+  UNIQUE INDEX email_UNIQUE (email ASC) VISIBLE);
+
+
+CREATE TABLE produtos (
+produto_id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
+nome VARCHAR(45) NOT NULL,
+descricao TEXT NOT NULL,
+valor DECIMAL (10,2) NOT NULL,
+quantidade INT NOT NULL
+)
+
+
+-------------------
+população
+
+INSERT INTO usuarios (email, senha) VALUES 
+('professor@email.com', '1234'),
+('aluno@estudo.com', '1234'),
+('admin@sistema.com', '1234');
+
+INSERT INTO produtos (nome, descricao, valor, quantidade) VALUES 
+('Laranja Pera', 'Laranja doce e suculenta, ideal para sucos.', 5.90, 100),
+('Banana Prata', 'Cacho com 6 unidades, madura e doce.', 4.50, 50),
+('Maçã Gala', 'Maçã vermelha crocante, direto do produtor.', 2.30, 200),
+('Melancia Inteira', 'Fruta grande, hidratante e refrescante.', 15.00, 20),
+('Abacaxi Pérola', 'Abacaxi maduro, doce e com acidez equilibrada.', 7.80, 45),
+('Uva Thompson', 'Uva verde sem semente, bandeja de 500g.', 12.00, 30),
+('Manga Palmer', 'Manga carnuda e sem fiapos, tipo exportação.', 6.50, 60);
